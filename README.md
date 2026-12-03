@@ -19,10 +19,6 @@
 
 Запуск: python books_parser.py
 
-## Telegram-бот для кав'ярні
-
-Бот із кнопками "Меню", "Адреса" та "Години роботи". Запуск: python cafe_bot.py (потрібен токен бота у файлі .env).
-
 ## Звіт в Excel
 
 Скрипт читає books.csv, рахує кількість і середню ціну книг та зберігає звіт у books_report.xlsx. Запуск: python books_report.py
