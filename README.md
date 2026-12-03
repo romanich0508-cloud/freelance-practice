@@ -26,3 +26,7 @@
 ## Звіт в Excel
 
 Скрипт читає books.csv, рахує кількість і середню ціну книг та зберігає звіт у books_report.xlsx. Запуск: python books_report.py
+
+## Парсер цитат
+
+Програма збирає цитати, теги й авторів з усіх сторінок сайту quotes.toscrape.com та зберігає їх у файл quotes.csv. Запуск: python quotes_parser.py
